@@ -10,14 +10,22 @@ import numpy as np
     
 ## arrange function
 
-empty =[]
-for i in range(25) :
-    empty.append(i)
-
-  
-
-print(np.arange(2,12,2))
-reaarange = np.arange(1,17)
-ar1 = reaarange.reshape(4,4)
-print(ar1)
+# empty =[]
+# for i in range(25) :
+#     empty.append(i)
+# print(np.arange(2,12,2))
+# reaarange = np.arange(1,17)
+# ar1 = reaarange.reshape(4,4)
+# print(ar1)
 print(np.ones((4,4)))
+
+print(np.zeros((4,5),dtype=int))
+print(np.random.random((3,4)))
+
+
+
+print(np.identity(3))
+
+
+print(np.linspace(10,20,30))
+
